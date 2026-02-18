@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Indian Constitution Quiz",
+  "version": "1.0.0",
+  "description": "Take one Indian Constitution MCQ every 10 minutes.",
+  "permissions": ["alarms", "storage"],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "Constitution Quiz",
+    "default_popup": "popup.html"
+  }
+}
